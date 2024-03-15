@@ -8,3 +8,16 @@
 <img width="244" alt="보드매니저" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/723a02cc-46c8-48d1-b1c3-a17ddd54b7b9"><BR>
 > * ESP32를 컴퓨터에 연결 후 보드 및 포트 선택 메뉴에서 보드(DOIT ESP32 DEVKIT V1)와 포트 선택<BR><BR>
 <img width="523" alt="보트및포트선택" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/db20b1df-0bb8-40c7-9311-85db3677826f"><BR>
+## ESP32 내장 LED 점멸 실습
+`int LED_BULITIN = 2; // 내장 LED에 연결된 핀 번호`
+
+`void setup() {`
+  `pinMode(LED_BULITIN, OUTPUT); // LED핀을 출력모드로 설정`
+`}`
+
+`void loop() {`
+  `digitalWrite(LED_BULITIN, HIGH); // LED를 1초동안 점등`
+  `delay(1000);`
+  `digitalWrite(LED_BULITIN, LOW); // LED를 1초동안 소등`
+  `delay(1000);`
+`}`
