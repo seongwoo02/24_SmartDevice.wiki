@@ -1,4 +1,4 @@
 # 스마트 디바이스 보고서
 ## 1주차~ <BR>
-> * 1주차 : [테스트용](https://github.com/seongwoo02/24_SmartDevice/wiki/TEST1)  <BR>
+> * 1주차 : [IoT](https://github.com/seongwoo02/24_SmartDevice/wiki/IoT%EC%9D%98-%EA%B0%9C%EB%85%90%EA%B3%BC-ESP32-%EC%86%8C%EA%B0%9C)<BR>
 > * 2주차 : <BR>
