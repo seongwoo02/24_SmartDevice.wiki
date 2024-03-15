@@ -18,3 +18,18 @@
 > * Espressif Systems에서 개발한 저전력, 고성능의 마이크로컨트롤러(System on a Chip, SoC)이다.<BR>
 > * 이 칩은 IoT프로젝트와 관련된 다양한 애플리케이션에 널리 사용된다.<BR>
 > * 와이파이(Wi-Fi) 및 블루투스(Bluetooth) 저전력 기능을 통합한 연결성을 제공한다.<BR>
+## ESP32의 주요 특징
+> * 듀얼 코어 처리기 : 처리 성능 향상<BR>
+> * 와이파이 및 블루투스 연결 : 다양한 무선 통신 가능<BR>
+> * 낮은 전력 소비 : 배터리 수명을 최적화 및 에너지 효율 증가<BR>
+> * GPIO 및 주변장치 지원 : 사용자의 다양한 환경에 적용 가능<BR>
+> * 개발 도구 및 지원 : Aduino와 호환 가능<BR>
+## ESP32 개발 도구
+> * Arduino IDE<BR>
+>   * 사용 언어 : C, C++<BR>
+> * ESP-IDF<BR>
+>   * 사용 언어 : C, C++<BR>
+> * MicroPython IDE<BR>
+>   * 사용 언어 : Python<BR>
+> * PlatformIO<BR>
+>   * 사용 언어 : C++, Python 등<BR>
