@@ -6,3 +6,5 @@
 <img width="598" alt="보드관리자URL" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/457825ca-dfac-420f-9344-6f25c849cda1"><BR>
 > * 보드 및 포트 선택 메뉴에서 보드(DOIT ESP32 DEVKIT V1)와 포트 선택<BR><BR>
 <img width="523" alt="보트및포트선택" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/db20b1df-0bb8-40c7-9311-85db3677826f"><BR>
+> * 보드 매니저에서 esp32 by Espressif Systems다운<BR><BR>
+<BR>
