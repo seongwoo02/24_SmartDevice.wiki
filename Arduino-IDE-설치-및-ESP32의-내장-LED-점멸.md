@@ -9,6 +9,7 @@
 > * ESP32를 컴퓨터에 연결 후 보드 및 포트 선택 메뉴에서 보드(DOIT ESP32 DEVKIT V1)와 포트 선택<BR><BR>
 <img width="523" alt="보트및포트선택" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/db20b1df-0bb8-40c7-9311-85db3677826f"><BR>
 ## ESP32 내장 LED 점멸 실습
+> * 코드
 <PRE>
 <CODE>int LED_BULITIN = 2; // 내장 LED에 연결된 핀 번호
 
