@@ -21,5 +21,5 @@ void loop() {
   delay(1000);
   digitalWrite(LED_BULITIN, LOW); // LED를 1초동안 소등
   delay(1000);
-}
-</CODE></PRE>
+}</CODE>
+</PRE>
