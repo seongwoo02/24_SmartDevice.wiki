@@ -1,1 +1,2 @@
-## Arduino IDE 설치
+## Arduino IDE 설치 및 설정
+> * 아두이노 다운로드 홈페이지(<https://www.arduino.cc/en/software>)
