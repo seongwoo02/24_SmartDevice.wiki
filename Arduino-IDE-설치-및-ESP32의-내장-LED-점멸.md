@@ -4,7 +4,7 @@
 ## ESP32 연결
 > * 파일 -> 기본 설정 -> 추가 보드 관리자에 URL(https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_dev_index.json) 입력<BR><BR>
 <img width="598" alt="보드관리자URL" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/457825ca-dfac-420f-9344-6f25c849cda1"><BR>
-> * 보드 및 포트 선택 메뉴에서 보드(DOIT ESP32 DEVKIT V1)와 포트 선택<BR><BR>
-<img width="523" alt="보트및포트선택" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/db20b1df-0bb8-40c7-9311-85db3677826f"><BR>
 > * 보드 매니저에서 esp32 by Espressif Systems다운<BR><BR>
-<BR>
+<img width="244" alt="보드매니저" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/723a02cc-46c8-48d1-b1c3-a17ddd54b7b9"><BR>
+> * ESP32를 컴퓨터에 연결 후 보드 및 포트 선택 메뉴에서 보드(DOIT ESP32 DEVKIT V1)와 포트 선택<BR><BR>
+<img width="523" alt="보트및포트선택" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/db20b1df-0bb8-40c7-9311-85db3677826f"><BR>
