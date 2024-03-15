@@ -3,4 +3,5 @@
 ![아두이노 설치법](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/65bc7d7c-4b2a-45aa-8245-a11da25dfc25)<BR>
 ## ESP32 연결
 > * 파일 -> 기본 설정 -> 추가 보드 관리자에 URL(https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_dev_index.json) 입력<BR><BR>
-
+<img width="598" alt="보드관리자URL" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/457825ca-dfac-420f-9344-6f25c849cda1">
+> * 보드 및 포트 선택 메뉴에서 보드와 포트 선택<BR><BR>
