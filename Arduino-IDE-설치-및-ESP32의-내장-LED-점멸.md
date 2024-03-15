@@ -28,3 +28,7 @@ void loop() {
 ![코드입력후실행](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/584f2746-32cd-414b-9461-6c683bfe1bb2)<BR>
 * 오류없이 정상적으로 업로드가 되었다면 파란색 LED가 점멸한다.<BR><BR>
 ![ESP32 LED 점멸](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/7d10db3c-7276-4aea-aa2f-875b441dbf05)<BR>
+*****
+## 경험한 오류 및 해결법
+드라이버 업데이트를 했고, 보드매니저 URL도 입력했고, 보드 및 포트 선택도 잘 하였음에도 오류가 발생할 때가 있었다.<BR><BR>
+<BR>
