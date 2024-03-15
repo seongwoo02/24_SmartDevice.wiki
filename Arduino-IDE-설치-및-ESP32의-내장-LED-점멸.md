@@ -30,7 +30,7 @@ void loop() {
 ![ESP32 LED 점멸](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/7d10db3c-7276-4aea-aa2f-875b441dbf05)<BR>
 *****
 ## 오류 발생 과 해결
-드라이버 업데이트를 했고, 보드매니저 URL도 입력했고, 보드 및 포트 선택도 잘 하였음에도 오류가 발생할 때가 있었다.<BR><BR>
+드라이버 업데이트를 했고, 보드매니저 URL도 입력했고, 보드 및 포트 선택도 잘 하였음에도 오류가 발생했었다.<BR><BR>
 <img width="895" alt="오류코드" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/54b8a07c-bbb2-429a-bd1a-8fdfbbb660a1"><BR>
 이 오류를 출력창에 'Connecting'이라는 문자가 입력이 되었을 때 리셋 버튼을 누르고 있는 것으로 해결하였다.<BR>
 *****
