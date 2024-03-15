@@ -27,4 +27,4 @@ void loop() {
 * 코드 입력 후 좌측 상단 업로드(->) 버튼을 클릭한다.<BR><BR>
 ![코드입력후실행](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/584f2746-32cd-414b-9461-6c683bfe1bb2)<BR>
 * 오류없이 정상적으로 업로드가 되었다면 파란색 LED가 점멸한다.<BR>
-https://github.com/seongwoo02/24_SmartDevice/assets/91441058/6319fadc-3c00-40b3-a80d-13d8106a3edb<BR>
+<img wigth="80%" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/6319fadc-3c00-40b3-a80d-13d8106a3edb"/><BR>
