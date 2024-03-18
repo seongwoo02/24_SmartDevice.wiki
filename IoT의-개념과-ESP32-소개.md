@@ -1,6 +1,7 @@
 ## IoT란?
 * IoT(Internet of Things)는 사물 인터넷이라고 부르며 센서, 처리 능력, 소프트웨어 및 기타 기술을 갖춘 물리적 객체를 의미한다.<BR>
 * 인터넷이나 다른 통신 네트워크를 통해 다른 기기와 시스템과 데이터를 연결하고 교환한다.<BR>
+![IoT란](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/ff14a092-39fb-4d20-8fca-29f7e72118b1)
 ## IoT의 작동
 * 센서 : IoT 기기 및 주변 상태를 감지<BR>
 * 처리 : 감지된 센서 데이터의 계산, 디스플레이 등의 동작<BR>
