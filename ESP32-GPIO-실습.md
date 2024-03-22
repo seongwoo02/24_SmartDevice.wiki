@@ -95,10 +95,10 @@ void loop() {
 
 https://github.com/seongwoo02/24_SmartDevice/assets/91441058/e382a8f2-557c-440e-8cb2-8937d4939330
 
-## ESP32 버튼으로 외장 LED 제어
+## 버튼을 이용하여 외장 LED 제어
 ![image](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/92786d48-c7b4-4afb-b194-e3ff033e119d)<BR>
 * 위 그림과 같이 버튼과 외장 LED를 ESP32에 연결한다.<BR>
-* 버튼으로 외장 LED를 제어하기 위한 코드
+* 코드
 <PRE>
 <CODE>const int buttonPin = 33; // 버튼 핀의 번호
 const int ledPin = 4; // LED의 핀 번호
@@ -127,4 +127,29 @@ void loop() {
 
 https://github.com/seongwoo02/24_SmartDevice/assets/91441058/5c99cdd2-89a8-430a-a5d1-d842b15a3d12
 
-## 
+## 가변저항을 이용해 외장 LED 제어
+![image](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/a2c51c03-222c-4dc8-b574-b7fbe0dbb876)
+* 위 그림같이 가변저항과 외장 LED를 ESP32에 연결한다.<BR>
+* 코드
+<PRE>
+<CODE>const int potPin = 34;  // 가변저항 모듈은 GPIO 34(아날로그 ADC1_CH6)에 연결
+const int ledPin = 4;   // LED 모듈은 GPIO 4에 연결
+int potValue = 0;       // 가변저항 값을 저장하기 위한 변수
+
+void setup() {
+  pinMode(ledPin, OUTPUT);
+  pinMode(potPin, INPUT);
+}
+
+// loop 함수는 전원이 꺼질때까지 계속해서 실행
+void loop() {
+  // 가변저항 값을 읽음
+  potValue = analogRead(potPin);
+  analogWrite(ledPin, map(potValue, 0, 4095, 0, 255));
+  delay(500);
+}</CODE>
+</PRE>
+* 위 코드를 입력한 후 실행을 하면 아래 영상과 다이얼을 오른쪽으로 돌리면 외장 LED가 밝아지고 왼쪽으로 돌리면 외장 LED가 어두워진다.<BR>
+
+https://github.com/seongwoo02/24_SmartDevice/assets/91441058/f567fa73-ffb5-4fbc-9af2-4c7d4e3337f2
+
