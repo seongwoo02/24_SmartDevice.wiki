@@ -81,14 +81,14 @@ int buttonState = 0; // 버튼 상태를 읽기 위한 변수
 
 void setup() {
   pinMode(ledPin, OUTPUT); // LED핀을 출력모드로 설정
-  pinMode(buttonPin, INPUT); // 푸쉬버튼 핀을 입력으로 초기화
+  pinMode(buttonPin, INPUT); // 푸쉬 버튼 핀을 입력으로 초기화
 }
 
 // loop 함수는 전원이 꺼질때까지 계속해서 실행
 void loop() {
-  // 버튼의 상태를 읽습니다.
+  // 버튼의 상태를 읽는다.
   buttonState = digitalRead(buttonPin);
-  // 버튼이 눌렸는지 확인합니다. 눌렸다면 buttonState는 LOW입니다.
+  // 버튼이 눌렸는지 확인한다. 눌렸다면 buttonState는 LOW
   if (buttonState == LOW) {
     // LED 켜기
     digitalWrite(ledPin, HIGH);
@@ -98,3 +98,8 @@ void loop() {
   }
 }</CODE>
 </PRE>
+* 위 코드를 입력한 후 실행을 하면 아래 영상과 같이 버튼을 누르면 외장 LED가 켜지고 버튼을 안 누르면 꺼진다.<BR>
+
+https://github.com/seongwoo02/24_SmartDevice/assets/91441058/5c99cdd2-89a8-430a-a5d1-d842b15a3d12
+
+## 
