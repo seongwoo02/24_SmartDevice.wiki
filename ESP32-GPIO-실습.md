@@ -28,7 +28,7 @@
 * Wi-Fi사용 중인 경우에는 ADC2 채널은 사용할 수 없다.
 * ESP32 Devkit에서 아날로그 입력으로 쓸 수 있는 핀은 아래와 같다.
 > * ADC1 채널과 GPIO핀
-> ADC1_CHANNEL_0 - GPIO 36<BR>
+>> ADC1_CHANNEL_0 - GPIO 36<BR>
 > ADC1_CHANNEL_1 - GPIO 37<BR>
 > ADC1_CHANNEL_2 - GPIO 38<BR>
 > ADC1_CHANNEL_3 - GPIO 39<BR>
