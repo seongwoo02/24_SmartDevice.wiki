@@ -154,3 +154,4 @@ void loop() {
 https://github.com/seongwoo02/24_SmartDevice/assets/91441058/f567fa73-ffb5-4fbc-9af2-4c7d4e3337f2
 
 ## 후기
+Wi-Fi사용 중에는 ADC2 채널을 사용할 수 없는 것을 배울 때 굳이 왜 이렇게 만들었는지 궁금했다.
