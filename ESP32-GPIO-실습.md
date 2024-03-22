@@ -19,5 +19,5 @@ void loop() {
   delay(1000);                  // 1초 딜레이주기
   digitalWrite(led_Pin, LOW);   // led_Pin에 LOW값 입력
   delay(1000);                  // 1초 딜레이주기
-}<code/>
+}</code>
 </pre>
