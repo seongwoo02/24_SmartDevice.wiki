@@ -21,7 +21,7 @@
 > * 출력 값 범위 - 해상도 값에 따라 달라짐
 > * 출력 대역폭 - 높음(평균적으로 몇 kHz에서 수십 kHz 이상)
 > * 용도 - LED 밝기 제어, 모터 속도 제어 등에 사용
-> * 함수 - ledcWrite(), analogWrite()
+> * 함수 - ledcWrite(), analogWrite()<BR>
 ![image](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/2004c267-49c5-4836-9afc-3c1fbfe7926d)
 * ESP32 Devkit에서 아날로그 입력으로 쓸 수 있는 핀은 위 그림과 같다.
 * Wi-Fi사용 중인 경우에는 ADC2 채널은 사용할 수 없다.
