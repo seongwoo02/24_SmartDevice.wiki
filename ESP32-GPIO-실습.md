@@ -22,10 +22,10 @@
 > * 출력 대역폭 - 높음(평균적으로 몇 kHz에서 수십 kHz 이상)
 > * 용도 - LED 밝기 제어, 모터 속도 제어 등에 사용
 > * 함수 - ledcWrite(), analogWrite()
-## ESP32 외장 LED 점멸
+## ESP32 외장 LED 실습
 ![image](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/59d64166-8730-4e2c-80c9-55b0303cae0a)<BR>
 * 위 그림같이 외장 LED를 ESP32에 연결한다.<BR>
-* 코드
+* 외장 LED 점멸 코드
 <PRE>
 <CODE>const int led_Pin = 4;  // 외장 LED 핀 번호 설정
 
@@ -44,3 +44,57 @@ void loop() {
 
 https://github.com/seongwoo02/24_SmartDevice/assets/91441058/f7b2d9f4-68dc-43bd-a760-ad5638fa2ab2
 
+
+* 서서히 켜지고 꺼지는 외장 LED 코드
+<PRE>
+<CODE>const int led_Pin = 4;  // 4는 GPIO4
+
+void setup() {
+  pinMode(led_Pin, OUTPUT);  // led_Pin을 출력으로 설정
+}
+
+void loop() {
+  // LED밝기 증가
+  for (int i = 0; i <=255; i++) {
+    analogWrite(led_Pin, i); // PWM으로 LED밝기 변경
+    delay(15);
+  }
+  // LED밝기 감소
+  for (int i = 255; i >=0; i--) {
+    analogWrite(led_Pin, i); // PWM으로 LED밝기 변경
+    delay(15);
+  }
+}</CODE>
+</PRE>
+* 위 코드를 입력한 후 실행을 하면 아래 영상과 같이 외장 LED가 서서히 켜지고 꺼진다.<BR>
+
+https://github.com/seongwoo02/24_SmartDevice/assets/91441058/e382a8f2-557c-440e-8cb2-8937d4939330
+
+## ESP32 버튼으로 외장 LED 제어
+![image](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/92786d48-c7b4-4afb-b194-e3ff033e119d)<BR>
+* 위 그림과 같이 버튼과 외장 LED를 ESP32에 연결한다.<BR>
+* 버튼으로 외장 LED를 제어하기 위한 코드
+<PRE>
+<CODE>const int buttonPin = 33; // 버튼 핀의 번호
+const int ledPin = 4; // LED의 핀 번호
+int buttonState = 0; // 버튼 상태를 읽기 위한 변수
+
+void setup() {
+  pinMode(ledPin, OUTPUT); // LED핀을 출력모드로 설정
+  pinMode(buttonPin, INPUT); // 푸쉬버튼 핀을 입력으로 초기화
+}
+
+// loop 함수는 전원이 꺼질때까지 계속해서 실행
+void loop() {
+  // 버튼의 상태를 읽습니다.
+  buttonState = digitalRead(buttonPin);
+  // 버튼이 눌렸는지 확인합니다. 눌렸다면 buttonState는 LOW입니다.
+  if (buttonState == LOW) {
+    // LED 켜기
+    digitalWrite(ledPin, HIGH);
+  } else {
+    // LED 끄기
+    digitalWrite(ledPin, LOW);
+  }
+}</CODE>
+</PRE>
