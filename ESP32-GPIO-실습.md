@@ -1,8 +1,19 @@
 ## ESP32와 DOIT ESP32 DEVKIT V1
+* GPIO(General Purpose Input Output)<BR>
 * ESP32 칩은 다양한 기능을 가진 48핀과 함께 제공된다.<BR> 
 * DOIT ESP32 DEVKIT V1의 경우 30개의 핀이 노출되어 사용 가능하다.<BR>
 ![image](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/02d64270-1654-4d28-a02e-0d298aae2a0f)<BR>
-* ESP32 Devkit은 EN, VIN, 3V3, GND핀 및 입력 전용핀(34, 35, 36, 39)을 제외한 모든 핀을 디지털 출력으로 사용할 수 있다.<BR>
+* ESP32 Devkit은 EN, VIN, 3V3, GND핀 및 입력 전용핀(34, 35, 36, 39)을 제외한 모든 핀을 디지털 출력 및 아날로그 출력으로 사용할 수 있다.<BR>
+* 아두이노와 동일하게 PWM출력을 지원하며, 추가로 DAC(Digital-to-Analog Converter)를 지원한다.<BR>
+> PWM 대역폭을 변경하여 LED 밝기, 모터 회전수 등을 조절함
+* DAC
+> * 출력방식 - 아날로그 출력
+> * 지원 핀 - 25, 26
+> * 해상도 - 8bit
+> * 출력 값 범위 - 0~255
+> * 출력 대역폭 - 낮음(평균적으로 kHz 이하)
+> * 용도 - 정확한 값을 제공하며, 오디오 출력, 전압 제어 등에 사용
+> * 함수 - dacWrite()
 ## ESP32 외장 LED 점멸
 ![image](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/59d64166-8730-4e2c-80c9-55b0303cae0a)<BR>
 * 위 그림같이 외장 LED를 ESP32에 연결한다.<BR>
