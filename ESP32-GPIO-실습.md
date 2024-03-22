@@ -7,8 +7,8 @@
 ![image](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/59d64166-8730-4e2c-80c9-55b0303cae0a)<BR>
 * 위 그림같이 외장 LED를 ESP32에 연결한다.<BR>
 * 코드
-<pre>
-<code>const int led_Pin = 4;  // 외장 LED 핀 번호 설정
+<PRE>
+<CODE>const int led_Pin = 4;  // 외장 LED 핀 번호 설정
 
 void setup() {
   pinMode(led_Pin, OUTPUT);  // led_Pin을 출력으로 설정
@@ -19,5 +19,5 @@ void loop() {
   delay(1000);                  // 1초 딜레이주기
   digitalWrite(led_Pin, LOW);   // led_Pin에 LOW값 입력
   delay(1000);                  // 1초 딜레이주기
-}</code>
-</pre>
+}</CODE>
+</PRE>
