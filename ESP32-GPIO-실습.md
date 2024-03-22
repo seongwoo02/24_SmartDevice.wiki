@@ -5,7 +5,7 @@
 ![image](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/02d64270-1654-4d28-a02e-0d298aae2a0f)<BR>
 * ESP32 Devkit은 EN, VIN, 3V3, GND핀 및 입력 전용핀(34, 35, 36, 39)을 제외한 모든 핀을 디지털 출력 및 아날로그 출력으로 사용할 수 있다.<BR>
 * 아두이노와 동일하게 PWM출력을 지원하며, 추가로 DAC(Digital-to-Analog Converter)를 지원한다.<BR>
-> PWM 대역폭을 변경하여 LED 밝기, 모터 회전수 등을 조절함
+> PWM - 대역폭을 변경하여 LED 밝기, 모터 회전수 등을 조절함
 * DAC
 > * 출력방식 - 아날로그 출력
 > * 지원 핀 - 25, 26
