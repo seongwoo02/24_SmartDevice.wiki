@@ -21,3 +21,7 @@ void loop() {
   delay(1000);                  // 1초 딜레이주기
 }</CODE>
 </PRE>
+* 위 코드를 입력한 후 실행을 하면 아래 영상과 같이 외장 LED가 점멸한다.
+
+https://github.com/seongwoo02/24_SmartDevice/assets/91441058/f7b2d9f4-68dc-43bd-a760-ad5638fa2ab2
+
