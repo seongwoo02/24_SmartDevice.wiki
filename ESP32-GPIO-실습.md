@@ -22,6 +22,30 @@
 > * 출력 대역폭 - 높음(평균적으로 몇 kHz에서 수십 kHz 이상)
 > * 용도 - LED 밝기 제어, 모터 속도 제어 등에 사용
 > * 함수 - ledcWrite(), analogWrite()
+![image](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/2004c267-49c5-4836-9afc-3c1fbfe7926d)
+* ESP32 Devkit에서 아날로그 입력으로 쓸 수 있는 핀은 위 그림과 같다.
+* Wi-Fi사용 중인 경우에는 ADC2 채널은 사용할 수 없다.
+* ESP32 Devkit에서 아날로그 입력으로 쓸 수 있는 핀은 아래와 같다.
+> * ADC1 채널과 GPIO핀
+> ADC1_CHANNEL_0 - GPIO 36
+> ADC1_CHANNEL_1 - GPIO 37
+> ADC1_CHANNEL_2 - GPIO 38
+> ADC1_CHANNEL_3 - GPIO 39
+> ADC1_CHANNEL_4 - GPIO 32
+> ADC1_CHANNEL_5 - GPIO 33
+> ADC1_CHANNEL_6 - GPIO 34
+> ADC1_CHANNEL_7 - GPIO 35
+> * ADC2 채널과 GPIO핀
+> ADC2_CHANNEL_0 - GPIO 4
+> ADC2_CHANNEL_1 - GPIO 0
+> ADC2_CHANNEL_2 - GPIO 2
+> ADC2_CHANNEL_3 - GPIO 15
+> ADC2_CHANNEL_4 - GPIO 13
+> ADC2_CHANNEL_5 - GPIO 12
+> ADC2_CHANNEL_6 - GPIO 14
+> ADC2_CHANNEL_7 - GPIO 27
+> ADC2_CHANNEL_8 - GPIO 25
+> ADC2_CHANNEL_9 - GPIO 26
 ## ESP32 외장 LED 실습
 ![image](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/59d64166-8730-4e2c-80c9-55b0303cae0a)<BR>
 * 위 그림같이 외장 LED를 ESP32에 연결한다.<BR>
