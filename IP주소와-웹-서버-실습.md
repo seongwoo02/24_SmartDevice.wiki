@@ -45,7 +45,7 @@
 * 코드
 <pre>
 <code>// Import required libraries
-#include &lt;WiFi.h&gt;`ㅗㅑ`
+#include &lt;WiFi.h&gt;
 #include &lt;AsyncTCP.h&gt;
 #include &lt;ESPAsyncWebSrv.h&gt;
 
@@ -63,27 +63,27 @@ const int output2 = 2;
 AsyncWebServer server(80);
 
 const char index_html[] PROGMEM = R"rawliteral(
-<!DOCTYPE html>
-<html>
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="icon" href="data:,">
-  <style>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+  &lt;link rel="icon" href="data:,"&gt;
+  &lt;style&gt;
     html { font-family: Helvetica; display: inline-block; 
             margin: 0px auto; text-align: center; }
     .button { background-color: #4CAF50; border: none; 
               color: white; padding: 16px 40px; text-decoration: none; 
               font-size: 30px; margin: 2px; cursor: pointer; }
     .button2 { background-color: #555555; }
-  </style>
-</head>
-<body>
-  <h1>ESP32 웹 서버</h1>
-  <p>GPIO 2 - 상태 %STATE%</p>
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;ESP32 웹 서버&lt;/h1&gt;
+  &lt;p&gt;GPIO 2 - 상태 %STATE%&lt;/p&gt;
   %BUTTON%
-</body>
-</html>
+&lt;/body&gt;
+&lt;/html&gt;
 )rawliteral";
 
 // Replaces placeholder with button section in your web page
@@ -96,11 +96,11 @@ String processor(const String& var) {
     String buttons = "";
 
     if (output2State == "off") {
-      buttons += "<p><a href=\"/2/on\"> \
-                  <button class=\"button\">ON</button></a></p>";
+      buttons += "&lt;p&gt;&lt;a href=\"/2/on\"&gt; \
+                  &lt;button class=\"button\"&gt;ON&lt;/button>&lt;/a>&lt;/p&gt;";
     } else {
-      buttons += "<p><a href=\"/2/off\"> \
-                  <button class=\"button button2\">OFF</button></a></p>";
+      buttons += "&lt;p>&lt;a href=\"/2/off\"> \
+                  &lt;button class=\"button button2\"&gt;OFF&lt;/button&gt;&lt;/a&gt;&lt;/p&gt;";
     }
     return buttons;
   }
