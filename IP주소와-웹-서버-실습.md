@@ -1,10 +1,10 @@
 ## IP주소
-###  IPv4(Internet Protocol verson 4)
+###  IPv4(Internet Protocol version 4)
 * 세계적으로 가장 널리 사용되는 인터넷 프로토콜
 * 32비트 주소 체계 사용
 * 주소의 형태 - 192.168.0.1
 * 인터넷이 연결되는 장치들이 늘어남에 따라 주소가 부족함
-### IPv6(Internet Protocol verson 6)
+### IPv6(Internet Protocol version 6)
 * 주소 고갈 문제를 해결할 새로운 주소 체계
 * 128비트 주소 체계 사용
 * 주소의 형태 - 2001:0db8:85a3:0000:0000:8a2e:0370:7334
