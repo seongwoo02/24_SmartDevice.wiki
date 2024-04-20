@@ -30,3 +30,4 @@
 * 게임 서버
 * 웹 서버
 * FTP 서버
+## DNS(Domain Name System)
