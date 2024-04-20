@@ -5,3 +5,5 @@
 * 3주차 : [ESP32 GPIO 실습](https://github.com/seongwoo02/24_SmartDevice/wiki/ESP32-GPIO-%EC%8B%A4%EC%8A%B5)<BR>
 * 4주차 : [블루투스통신 실습](https://github.com/seongwoo02/24_SmartDevice/wiki/%EB%B8%94%EB%A3%A8%ED%88%AC%EC%8A%A4%ED%86%B5%EC%8B%A0-%EC%8B%A4%EC%8A%B5)<BR>
 * 5주차 : [웹 서버](https://github.com/seongwoo02/24_SmartDevice/wiki/%EC%9B%B9-%EC%84%9C%EB%B2%84)<BR>
+* 6주차 : X
+* 7주차 : 
