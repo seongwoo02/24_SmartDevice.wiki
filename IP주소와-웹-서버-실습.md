@@ -160,9 +160,9 @@ void loop() {
 }</code>
 </pre>
 ### 실험 결과
-* GPIO 2 off 상태일 때
+* GPIO 2 off 상태일 때<br>
 <img width="428" alt="5-2GPIO2off상태" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/eefc9973-6933-4ff4-945d-6e0835ad3765"><br>
 ![off상태일때](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/20147a10-80a4-4762-ab09-ce4479c17c06)<br>
-* GPIO 2 on 상태일 때
+* GPIO 2 on 상태일 때<br>
 <img width="444" alt="5-2GPIO2on상태" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/c3073da2-f106-4510-bad1-087a2598b80f"><br>
 ![on상태일때](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/5defb999-8384-4c40-97cf-4565931341cb)<br>
