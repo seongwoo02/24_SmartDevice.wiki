@@ -180,7 +180,7 @@ float readUltrasonicSensor() {
   return distance;
 }</code>
 </pre>
-### 과정
+### 과정 및 결과
 * 시리얼 모니터 결과<br>
 ![image](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/aec40d9a-087f-4009-b7f0-a7a129e9861f)<br>
 * 어플 설치<br>
@@ -197,3 +197,27 @@ float readUltrasonicSensor() {
 ![패널 생성 설정](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/2ca320ff-0d4f-4a53-b3b7-e67a14c20a84)<br>
 * 결과<br>
 ![결과](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/08609953-99ab-44fd-97ba-310d12c8a70f)<br>
+## 능동 부저 제어
+### 회로 연결
+* 아래 그림같이 회로를 연결한다.<br>
+![image](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/691cce4c-e53f-4b36-b607-9c509ab7aff5)<br>
+### 코드
+<pre>
+<code>const int buzzerPin = 2;  //led 핀 번호 설절
+
+void setup() {
+  pinMode(buzzerPin, OUTPUT);  //buzzerPin 을 출력으로 설정
+}
+
+void loop() {
+  digitalWrite(buzzerPin, HIGH);  //buzzerPin 에 HIGH 값 쓰기
+  delay(500);                     // 0.5 초 기다리기
+  digitalWrite(buzzerPin, LOW);   //buzzerPin 에 LOW 값 쓰기
+  delay(1000);                    // 1 초 기다리기
+}</code>
+</pre>
+### 결과
+
+https://github.com/seongwoo02/24_SmartDevice/assets/91441058/6a2d160a-4b02-4d7b-8d0d-9bff6aab6faa
+
+## 능동 부저 Subcriber
