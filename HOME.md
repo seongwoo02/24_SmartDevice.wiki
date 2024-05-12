@@ -8,3 +8,4 @@
 * 6주차 : X
 * 7주차 : [인터넷과 웹 서버 실습](https://github.com/seongwoo02/24_SmartDevice/wiki/%EC%9D%B8%ED%84%B0%EB%84%B7%EA%B3%BC-%EC%9B%B9-%EC%84%9C%EB%B2%84-%EC%8B%A4%EC%8A%B5)<br>
 * 8주차 : [외부 접속 웹 서버](https://github.com/seongwoo02/24_SmartDevice/wiki/%EC%99%B8%EB%B6%80-%EC%A0%91%EC%86%8D-%EC%9B%B9-%EC%84%9C%EB%B2%84)<br>
+* 9주차 : [MQTT]()<br>
