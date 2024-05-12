@@ -221,3 +221,109 @@ void loop() {
 https://github.com/seongwoo02/24_SmartDevice/assets/91441058/6a2d160a-4b02-4d7b-8d0d-9bff6aab6faa
 
 ## 능동 부저 Subcriber
+### 코드
+<pre>
+<code>#include <WiFi.h>
+#include <PubSubClient.h>
+
+// 다음 변수들을 당신의 SSID와 비밀번호로 대체하세요.
+const char* ssid = "seongwoo";
+const char* password = "88888888";
+
+// MQTT 브로커 IP 주소를 여기에 입력하세요 (예: "192.168.1.144")
+const char* mqtt_server = "test.mosquitto.org";
+const int mqttPort = 1883;
+const char* mqttTopic = "user1/esp32/buzzer";  // 사용자에 맞게 변경
+const int buzzerPin = 2;                       // 부저에 연결된 GPIO 핀 번호
+
+WiFiClient espClient;
+PubSubClient client(espClient);
+
+void setup_wifi() {
+  delay(10);
+  // Wi-Fi 네트워크에 연결 시작
+  Serial.println();
+  Serial.print("연결 중인 Wi-Fi: ");
+  Serial.println(ssid);
+
+  WiFi.begin(ssid, password);
+
+  while (WiFi.status() != WL_CONNECTED) {
+    delay(500);
+    Serial.print(".");
+  }
+
+  Serial.println("");
+  Serial.println("Wi-Fi 연결됨");
+  Serial.println("IP 주소: ");
+  Serial.println(WiFi.localIP());
+}
+
+void setup() {
+  // 시리얼 통신 초기화
+  Serial.begin(115200);
+  // Wi-Fi 연결 설정
+  setup_wifi();
+
+  client.setServer(mqtt_server, mqttPort);
+  client.setCallback(callback);
+
+  // 부저 핀을 출력 모드로 설정
+  pinMode(buzzerPin, OUTPUT);
+}
+
+void loop() {
+  if (!client.connected()) {
+    reconnect();
+  }
+  client.loop();  //MQTT 클라이언트를 유지하기 위해 호출
+}
+
+void callback(char* topic, byte* payload, unsigned int length) {
+  Serial.print("Receivedmessage: ");
+  Serial.print(topic);
+  Serial.print(" ");
+  for (int i = 0; i < length; i++) {
+    Serial.print((char)payload[i]);
+  }
+  Serial.println();
+
+  if (strcmp(topic, mqttTopic) == 0) {
+    if (payload[0] == '1') {
+      // 부저를 켜는 코드 작성
+      digitalWrite(buzzerPin, HIGH);
+    } else if (payload[0] == '0') {
+      // 부저를 끄는 코드 작성
+      digitalWrite(buzzerPin, LOW);
+    }
+  }
+}
+
+void reconnect() {
+  while (!client.connected()) {
+    Serial.print("Connectingto MQTT Broker...");
+    String clientId = "ESP32Client-";
+    clientId += String(random(0xffff), HEX);
+    if (client.connect(clientId.c_str())) {
+      Serial.println("Connected to MQTT Broker");
+      client.subscribe(mqttTopic);
+    } else {
+      Serial.print("Failed, rc=");
+      Serial.print(client.state());
+      Serial.println("Retrying in 5 seconds...");
+      delay(5000);
+    }
+  }
+}</code>
+</pre>
+### 과정
+* 새로운 대시보드 생성<br>
+![새 대시보드 생성](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/595fa504-6626-411d-aa4b-a110bdb87c67)<br>
+* 패널 생성<br>
+![부저 패널 생성](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/32ed6c36-63aa-4b02-8b5c-c76cf6613827)<br>
+* 패널 설정<br>
+![부저 패널 설정](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/400e31c5-5112-4b84-95ad-fe74f261459a)<br>
+* 스위치 OFF<br>
+![스위치 오프](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/cf51231b-1b2e-4bc4-9d2b-cb34149eb1fa)<br>
+* 스위치 ON<br>
+![스위치 온](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/e254504a-3d9f-48b9-ad67-d0ef400fa054)<br>
