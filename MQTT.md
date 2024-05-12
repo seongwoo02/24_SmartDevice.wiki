@@ -73,8 +73,8 @@ void loop() {
 ## 초음파 센서 값 Publish
 ### 코드
 <pre>
-<code>#include <WiFi.h>          //Wi-Fi 연결 관련 라이브러리
-#include <PubSubClient.h>  //MQTT 프로토콜을 사용하기 위한 라이브러리
+<code>#include &lt;WiFi.h&gt;          //Wi-Fi 연결 관련 라이브러리
+#include &lt;PubSubClient.h&gt;  //MQTT 프로토콜을 사용하기 위한 라이브러리
 
 // 다음 변수들을 당신의 SSID와 비밀번호로 대체하세요.
 const char* ssid = "ssid";      // 사용하는 WiFi 네트워크 이름 (SSID)
@@ -223,8 +223,8 @@ https://github.com/seongwoo02/24_SmartDevice/assets/91441058/6a2d160a-4b02-4d7b-
 ## 능동 부저 Subcriber
 ### 코드
 <pre>
-<code>#include <WiFi.h>
-#include <PubSubClient.h>
+<code>#include &lt;WiFi.h&gt;
+#include &lt;PubSubClient.h&gt;
 
 // 다음 변수들을 당신의 SSID와 비밀번호로 대체하세요.
 const char* ssid = "ssid";
