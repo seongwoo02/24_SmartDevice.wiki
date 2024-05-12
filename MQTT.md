@@ -28,7 +28,7 @@
 #실습
 ## 초음파 센서 거리 측정
 ### 회로 연결
-* 회로를 아래 그림과 같이 연결한다.
+* 회로를 아래 그림과 같이 연결한다.<br>
 ![image](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/2d12a0e6-9932-4453-9767-3057e76fcbe1)<br>
 ### 코드
 <pre>
@@ -68,5 +68,5 @@ void loop() {
 }</code>
 </pre>
 ### 결과
-* 거리에 따라 측정값이 변하는 것을 볼 수 있다.
+* 거리에 따라 측정값이 변하는 것을 볼 수 있다.<br>
 ![image](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/8fca3bc6-bd72-4e9f-85c8-a2d9269a4878)<br>
