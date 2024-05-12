@@ -77,8 +77,8 @@ void loop() {
 #include <PubSubClient.h>  //MQTT 프로토콜을 사용하기 위한 라이브러리
 
 // 다음 변수들을 당신의 SSID와 비밀번호로 대체하세요.
-const char* ssid = "seongwoo";      // 사용하는 WiFi 네트워크 이름 (SSID)
-const char* password = "88888888";  // 사용하는 WiFi 네트워크 비밀번호
+const char* ssid = "ssid";      // 사용하는 WiFi 네트워크 이름 (SSID)
+const char* password = "password";  // 사용하는 WiFi 네트워크 비밀번호
 
 const int trigPin = 12;  // 초음파 센서의 트리거 핀
 const int echoPin = 14;  // 초음파 센서의 에코 핀
@@ -227,8 +227,8 @@ https://github.com/seongwoo02/24_SmartDevice/assets/91441058/6a2d160a-4b02-4d7b-
 #include <PubSubClient.h>
 
 // 다음 변수들을 당신의 SSID와 비밀번호로 대체하세요.
-const char* ssid = "seongwoo";
-const char* password = "88888888";
+const char* ssid = "ssid";
+const char* password = "password";
 
 // MQTT 브로커 IP 주소를 여기에 입력하세요 (예: "192.168.1.144")
 const char* mqtt_server = "test.mosquitto.org";
@@ -327,3 +327,5 @@ void reconnect() {
 ![스위치 오프](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/cf51231b-1b2e-4bc4-9d2b-cb34149eb1fa)<br>
 * 스위치 ON<br>
 ![스위치 온](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/e254504a-3d9f-48b9-ad67-d0ef400fa054)<br>
+# 후기
+MQTT에 대해 배우고 실습을 진행하면서 발생한 오류들을 찾아보면서 많은 것을 배울 수 있었다.
