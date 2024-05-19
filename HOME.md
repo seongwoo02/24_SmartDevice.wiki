@@ -10,4 +10,4 @@
 * 8주차 : [외부 접속 웹 서버](https://github.com/seongwoo02/24_SmartDevice/wiki/%EC%99%B8%EB%B6%80-%EC%A0%91%EC%86%8D-%EC%9B%B9-%EC%84%9C%EB%B2%84)<br>
 * 9주차 : X
 * 10주차 : [MQTT](https://github.com/seongwoo02/24_SmartDevice/wiki/MQTT)<br>
-* 11주차 : []()<br>
+* 11주차 : [데이터베이스]()<br>
