@@ -171,11 +171,11 @@ void loop() {
 ## OLED 디스플레이 시간 출력
 ### 코드
 <pre>
-<code>#include <WiFi.h>  // WiFi 통신을 위한 라이브러리
-#include <time.h>  // 시간과 관련된 함수를 위한 라이브러리
+<code>#include &lt;WiFi.h&gt;  // WiFi 통신을 위한 라이브러리
+#include &lt;time.h&gt;  // 시간과 관련된 함수를 위한 라이브러리
 
-#include <Adafruit_GFX.h>      // 디스플레이를 위한 그래픽 라이브러리
-#include <Adafruit_SSD1306.h>  // SSD1306 OLED 디스플레이를 위한 라이브러리
+#include &lt;Adafruit_GFX.h&gt;      // 디스플레이를 위한 그래픽 라이브러리
+#include &lt;Adafruit_SSD1306.h&gt;  // SSD1306 OLED 디스플레이를 위한 라이브러리
 // SSD1306 디스플레이 객체 초기화
 Adafruit_SSD1306 display = Adafruit_SSD1306(128, 32, &Wire, -1);
 
