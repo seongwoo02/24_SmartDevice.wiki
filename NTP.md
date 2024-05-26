@@ -103,7 +103,11 @@ void onLedStateChange() {
 <img width="485" alt="image" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/3a062e8f-d271-4518-8ca8-27120ed43f48"><br>
 * Network” 섹션에서 Configure를 클릭한다.<br>
 <img width="1280" alt="image" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/37ff7e51-bf47-4538-9797-c1671e403bf3"><br>
-* 네트워크 이름, 네트워크 암호 및 Security Key를 입력하고 저장한다.
+* 네트워크 이름, 네트워크 암호 및 Security Key를 입력하고 저장한다.<br>
+<img width="485" alt="image" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/d4128621-0d7e-4fe0-887b-cea4dcd8bf90"><br>
+* Sketch 탭에서는 자동으로 생성된 스케치 파일을 볼 수 있다.<br>
+<img width="1280" alt="image" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/5ea57c05-b00f-419b-bc50-13d152977555"><br>
+
 
 
 
