@@ -87,3 +87,24 @@ void onLedStateChange() {
 <img width="1280" alt="image" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/84df6d94-4b0b-46b9-8154-f03d86696d93"><br>
 * 프로젝트의 이름을 입력하고, ADD를 클릭한다.<br>
 <img width="761" alt="image" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/41547692-8fe0-423a-a856-c71bdb3dbfa4"><br>
+* LED제어를 위해 led_state 변수를 추가한다.<br>
+<img width="487" alt="image" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/e9bcd93b-c1e1-4036-819c-0148834bdaec"><br>
+* 온습도 센서를 모니터링하기 위해 temperature 변수를 추가한다.<br>
+<img width="485" alt="image" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/bd627f04-973b-46a0-ac7a-ed03d9b911d7"><br>
+* Associated Device 섹션에서 Select Device 버튼을 클릭한다.<br>
+<img width="1280" alt="image" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/5985ef55-f388-42f9-a80c-797839ec8e57"><br>
+* SET UP NEW DEVICE를 선택한 뒤, Set up a 3rd Party device를 클릭한다.<br>
+<img width="486" alt="image" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/42fdcef4-0978-4d8e-8385-def1e637b989"><br>
+<img width="486" alt="image" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/2fee7c94-5199-4429-bc05-debd77d1cce2"><br>
+* ESP32를 선택하고 드롭다운 메뉴에서 DOIT ESP32 DEVKIT V1을 선택하고, Device의 이름을 정한다.<br>
+<img width="487" alt="image" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/9b4dfaeb-f3c5-4146-a4b1-d585c112b72f"><br>
+![image](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/54bd7f44-7c36-4874-8577-43f7af2e0c89)<br>
+* Device ID와 “ecurity Key를 받게 된다. Security Key는 이 화면에서만 조회할 수 있다.<br>
+<img width="485" alt="image" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/3a062e8f-d271-4518-8ca8-27120ed43f48"><br>
+* Network” 섹션에서 Configure를 클릭한다.<br>
+<img width="1280" alt="image" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/37ff7e51-bf47-4538-9797-c1671e403bf3"><br>
+* 네트워크 이름, 네트워크 암호 및 Security Key를 입력하고 저장한다.
+
+
+
+
