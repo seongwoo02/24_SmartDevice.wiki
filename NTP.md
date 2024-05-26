@@ -79,3 +79,11 @@ void onLedStateChange() {
   }
 }</code>
 </pre>
+### 설정
+* https://cloud.arduino.cc/에 Sign In을 한 후 Arduino Cloud에 들어간다.
+![image](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/064e325d-1b7c-493a-9359-c8852c504bb0)<br>
+<img width="1280" alt="image" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/a346152b-a38d-494b-a923-7e49720280e6"><br>
+* Things 탭에서 CREATE THING을 클릭한다.<br>
+<img width="1280" alt="image" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/84df6d94-4b0b-46b9-8154-f03d86696d93"><br>
+* 프로젝트의 이름을 입력하고, ADD를 클릭한다.<br>
+<img width="761" alt="image" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/41547692-8fe0-423a-a856-c71bdb3dbfa4"><br>
