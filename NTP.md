@@ -20,4 +20,10 @@
 * 주기적으로 NTP 서버에 접속하여 시간 갱신
 # 실습
 ## OLED 디스플레이 문자 출력
-### 
+### 하드웨어 연결
+![image](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/de02d4db-caa6-4f94-80e0-82ed817c0bf8)
+### 코드
+<pre>
+<code>
+</code>
+</pre>
