@@ -284,3 +284,4 @@ void loop() {
 }</code>
 </pre>
 ### 결과
+![image](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/3aa0d77f-6a29-42c6-9bff-167a72d12d87)
