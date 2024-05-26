@@ -1,0 +1,15 @@
+#NTP
+## NTP란
+* NTP(Network Time Protocol)는 네트워크를 통해 컴퓨터 시스템 간의 시간을 동기화하는 프로토콜이다.
+* 1980년대에 개발되었으며, 오늘날 인터넷과 로컬 네트워크에서 널리 사용된다.
+## NTP의 동작 원리
+* NTP는 서버와 클라이언트 간의 시간 정보를 주고받아 시간을 동기화
+* NTP 서버는 정밀한 원자 시계 또는 GPS를 통해 정확한 시간을 유지
+* 클라이언트는 주기적으로 NTP 서버에 접속하여 시간 정보를 갱신
+## NTP 계층 구조
+* NTP는 계층 구조를 가지며, 각 계층은 Stratum으로 불린다.
+* Stratum 0: 원자 시계, GPS 등 절대 시간을 제공하는 장치
+* Stratum 1: Stratum 0 장치와 직접 연결된 NTP 서버
+* Stratum 2: Stratum 1 서버와 동기화된 서버들
+* 이와 같은 방식으로 Stratum 15까지 존재
+![image](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/d1bbb38e-e9ca-446c-bf50-97c10063aa0e)
