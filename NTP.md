@@ -24,6 +24,58 @@
 ![image](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/de02d4db-caa6-4f94-80e0-82ed817c0bf8)
 ### 코드
 <pre>
-<code>
-</code>
+<code>#include "thingProperties.h"
+#include "DHT.h"
+
+int led_pin = 23;
+int dh11_pin = 13;
+
+DHT dht(dh11_pin, DHT11);
+
+void setup() {
+  pinMode(led_pin, OUTPUT);
+  dht.begin();
+  // Initialize serial and wait for port to open:
+  Serial.begin(9600);
+  // This delay gives the chance to wait for a Serial Monitor without blocking if none is found
+  delay(1500);
+
+  // Defined in thingProperties.h
+  initProperties();
+
+  // Connect to Arduino IoT Cloud
+  ArduinoCloud.begin(ArduinoIoTPreferredConnection);
+
+  setDebugMessageLevel(2);
+  ArduinoCloud.printDebugInfo();
+}
+
+void loop() {
+  ArduinoCloud.update();
+  // Your code here
+  // Read temperature as Celsius (the default)
+  temperature = dht.readTemperature();
+
+  // Check if any reads failed and exit early (to try again).
+  if (isnan(temperature)) {
+    Serial.println(F("Failed to read from DHT sensor!"));
+    return;
+  }
+
+  Serial.print(F("Temperature: "));
+  Serial.println(temperature);
+
+  delay(1000);
+}
+
+void onLedStateChange() {
+  // Add your code here to act upon LedState change
+  Serial.print("LED state is changed : ");
+  Serial.println(led_state);
+  if (led_state) {
+    digitalWrite(led_pin, HIGH);
+  } else {
+    digitalWrite(led_pin, LOW);
+  }
+}</code>
 </pre>
