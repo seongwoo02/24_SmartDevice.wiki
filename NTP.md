@@ -19,7 +19,7 @@
 * 클라이언트가 서버로부터 받은 시간을 기반으로 자신의 시간 조정
 * 주기적으로 NTP 서버에 접속하여 시간 갱신
 # 실습
-## OLED 디스플레이 문자 출력
+## 아두이노 클라우드
 ### 하드웨어 연결
 ![image](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/de02d4db-caa6-4f94-80e0-82ed817c0bf8)
 ### 코드
@@ -107,7 +107,67 @@ void onLedStateChange() {
 <img width="485" alt="image" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/d4128621-0d7e-4fe0-887b-cea4dcd8bf90"><br>
 * Sketch 탭에서는 자동으로 생성된 스케치 파일을 볼 수 있다.<br>
 <img width="1280" alt="image" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/5ea57c05-b00f-419b-bc50-13d152977555"><br>
+* 대시보드 설정<br>
+<img width="1280" alt="image" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/6d3f7860-b117-47b4-a6a9-2c1125ae994d"><br>
+* 다양한 위젯을 추가할 수 있다.<br>
+<img width="1280" alt="image" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/cb9ea4f8-1969-4b1e-b27c-efed250c3e41"><br>
+* led_state 변수를 제어할 switch 위젯을 선택한 후 위젯의 이름을 정해 준 뒤 Link Variable을 클릭해 준다.<br>
+<img width="1152" alt="image" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/c320d654-71ee-4be2-8dbd-f4b581508841"><br>
+* 디바이스(ESP32)와 변수(led_state)를 선택하여 위젯에 연결해 준다.<br>
+<img width="1151" alt="image" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/8edb57d9-bd3f-4e09-9c30-c6fa1644e782"><br>
+* temperature를 모니터링할 Chart 위젯을 추가하고 디바이스(ESP32)와 변수(temperature)를 선택하여 연결한다.<br>
+<img width="1151" alt="image" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/ef6c22b7-f1bd-43da-8d06-fcd37f969b08"><br>
+<img width="1152" alt="image" src="https://github.com/seongwoo02/24_SmartDevice/assets/91441058/cff7c58d-9668-4da4-a655-cba064bbe07f"><br>
+### 결과
+* 온도 값을 실시간으로 확인할 수 있고, 스위치를 통해 LED를 제어할 수 있다.<br>
+## OLED 디스플레이 문자 출력
+### 하드웨어 연결
+![image](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/0e7622ec-09c0-45bb-9bc3-a6efcc999ece)<br>
+### 코드
+<pre>
+<code>#include &lt;Adafruit_GFX.h&gt;
+#include &lt;Adafruit_SSD1306.h&gt;
 
+#define SCREEN_WIDTH 128
+#define SCREEN_HEIGHT 32
+
+Adafruit_SSD1306 display(SCREEN_WIDTH, SCREEN_HEIGHT, &Wire, -1);
+
+void setup() {
+  Serial.begin(9600);
+
+  // OLED 디스플레이 초기화
+  if (!display.begin(SSD1306_SWITCHCAPVCC, 0x3C)) {
+    Serial.println("SSD1306 오류");
+    while (true);
+  }
+
+  // OLED 디스플레이 클리어
+  display.clearDisplay();
+}
+
+void loop() {
+  // "Hello, World!"를 크기가 다른 세 개의 텍스트로 표시
+  display.clearDisplay();
+  
+  // 크기 6의 폰트로 텍스트 표시
+  display.setTextSize(1);
+  display.setTextColor(WHITE);
+  display.setCursor(0, 0);
+  display.println("Hello, World!");
+
+  // 크기 8의 폰트로 텍스트 표시
+  display.setTextSize(2);
+  display.setTextColor(WHITE);
+  display.setCursor(0, 15);
+  display.println("Hello, World");
+
+  display.display();
+  delay(2000);
+}</code>
+</pre>
+### 결과
+![image](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/921f4b97-1ca4-42ab-b1f5-98915a1cf9fd)
 
 
 
