@@ -14,3 +14,4 @@
 * 11주차 : [데이터베이스](https://github.com/seongwoo02/24_SmartDevice/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4)<br>
 * 12주차 : [Arduino Cloud와 NTP](https://github.com/seongwoo02/24_SmartDevice/wiki/Arduino-Cloud%EC%99%80-NTP)<br>
 * 13주차 : [공공데이터 활용](https://github.com/seongwoo02/24_SmartDevice/wiki/%EA%B3%B5%EA%B3%B5%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%99%9C%EC%9A%A9)<br>
+* 14주차 : []()<br>
