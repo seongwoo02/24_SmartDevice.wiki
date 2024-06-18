@@ -29,7 +29,7 @@
 # 실습
 ## Json Library 활용
 ### 코드
-```
+```c++
 #include <ArduinoJson.h>
 void setup() {
   // Initialize serial port
