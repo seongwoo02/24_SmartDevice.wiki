@@ -368,3 +368,4 @@ bool update_access_token() {
 }
 ```
 ### 결과
+![image](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/221ff41d-ae40-4b8c-a4f2-37fb03ea3195)
