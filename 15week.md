@@ -85,7 +85,7 @@ void setup() {
 void loop() {
   // not used in this example
 }
-```c++
+```
 ### 결과
 ![image](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/fdcfb1fa-ef0f-4bf2-9e53-8b48cec68c2f)
 ## JSON 인코딩
@@ -94,7 +94,7 @@ void loop() {
 ![image](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/94261c4e-d217-418d-be68-db36fe93da5a)<br>
 * 나머지는 위에 있는 실습과 동일
 ### 코드
-```
+```c++
 #include <ArduinoJson.h>
 
 void setup() {
