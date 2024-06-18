@@ -27,7 +27,7 @@
 * 스마트 홈 - 집안의 다양한 스마트 장치를 제어하고 자동화된 작업을 설정한다.
 * 데이터 시각화 및 모니터링 - 실시간 데이터를 시각화하고 모니터링 대시보드를 구축한다.
 # 실습
-## Json Library 활용
+## JSON 디코딩
 ### 과정
 * https://arduinojson.org/v6/assistant/#/ 사이트에 가서 Processor와 Mode, Input type 설정<br>
 ![image](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/0e8e74da-c5e9-4db4-bddf-1c190291ce13)<br>
@@ -35,7 +35,6 @@
 ![image](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/51894978-ee2b-41d9-b55b-4f17685dfae8)<br>
 * 권장 버퍼 크기 확인<br>
 ![image](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/b9170618-d40a-4875-9c05-36a4592a789b)<br>
-* 
 ### 코드
 ```c++
 #include <ArduinoJson.h>
@@ -87,3 +86,6 @@ void loop() {
   // not used in this example
 }
 ```
+### 결과
+![image](https://github.com/seongwoo02/24_SmartDevice/assets/91441058/fdcfb1fa-ef0f-4bf2-9e53-8b48cec68c2f)
+## JSON 인코딩
